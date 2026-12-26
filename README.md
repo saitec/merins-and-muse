@@ -3,7 +3,7 @@
 Merin Mandanna's portfolio, where every logo is a small see-through machine.
 Press one and it runs.
 
-**👉 See it live: https://claude.ai/artifact/LK5Yfc1NX2aFZ8x6ZpBoLA**
+**👉 See it live: https://saitec.github.io/merins-and-muse/**
 
 ![Going through the site](docs/film/tour.gif)
 
@@ -47,6 +47,15 @@ npm run build
 ```
 
 The finished site lands in `site/dist`. It is plain files, so any web host will do.
+
+### 🌍 Putting changes live
+
+You don't have to do anything. Change a file in `site/` on the `main` branch and GitHub
+rebuilds the page by itself in a minute or two. Watch it under the **Actions** tab.
+
+If you fork this, turn it on once for your copy: enable workflows under the **Actions** tab,
+then **Settings → Pages → Source → GitHub Actions**.
+Your address will be `https://<your name>.github.io/<repository name>/`.
 
 ---
 
