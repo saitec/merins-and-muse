@@ -220,3 +220,5 @@ should say `failed: 0`. On an M3 Pro a long scroll ran at a typical 17 ms a fram
 - Clips play silently and link to where they came from.
 - The page stores two things in the visitor's own browser: lights on or off, and an unfinished note.
 - Company logos belong to those companies.
+
+**Guides:** [How to change something](CONTRIBUTING.md) · [notes for agents](AGENTS.md) · [whose work we use](THIRD-PARTY.md)
