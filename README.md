@@ -86,30 +86,30 @@ video("name", "What people are looking at", "Who made it", "YouTubeID", 42),
 ![Throwing them around](docs/film/table.gif)
 
 ```
-┌─────────────┬──────────────────────────────────────────────────────────┐
-│ PUMA        │ Two cranks and a spring in the leg. Crouches, then leaps. │
-│ Meta        │ Three balls race round the loop.                          │
-│ Ferrari     │ A gear and a crank lift the horse into a rear.            │
-│ Mercedes    │ The star is a turbine on a bearing.                       │
-│ BMW         │ The roundel spins like a propeller.                       │
-│ Red Bull    │ Winds back, then charges the sun.                         │
-│ Formula 1   │ Start lights and a piston.                                │
-│ EY          │ Three drawers in the E, a plunger in the Y, a beam above. │
-│ ISRO        │ The arrow lifts off and the solar panels open.            │
-│ fal         │ An impeller in the middle of the mark.                    │
-├─────────────┼──────────────────────────────────────────────────────────┤
-│ Bulb        │ Turns the lights of the whole site on and off.            │
-│ Speaker     │ Turns sound on and off.                                   │
-│ Envelope    │ Opens, and takes you to the note.                         │
-│ Play button │ A tape deck. Runs the clips.                              │
-│ Sneaker     │ Coils in the sole.                                        │
-│ Helmet      │ The visor is on a gear.                                   │
-│ Plane       │ A rubber-band propeller.                                  │
-│ Pad thai    │ The chopsticks pinch.                                     │
-├─────────────┼──────────────────────────────────────────────────────────┤
-│ Arrow, hand, text caret, zoom lens, four-way move, hourglass            │
-│             │ The six original see-through cursors.                     │
-└─────────────┴──────────────────────────────────────────────────────────┘
+┌─────────────┬──────────────────────────────────────────────────────────────┐
+│ PUMA        │ Two cranks and a spring in the leg. Crouches, then leaps.    │
+│ Meta        │ Three balls race round the loop.                             │
+│ Ferrari     │ A gear and a crank lift the horse into a rear.               │
+│ Mercedes    │ The star is a turbine on a bearing.                          │
+│ BMW         │ The roundel spins like a propeller.                          │
+│ Red Bull    │ Winds back, then charges the sun.                            │
+│ Formula 1   │ Start lights and a piston.                                   │
+│ EY          │ Three drawers in the E, a plunger in the Y, a beam above.    │
+│ ISRO        │ The arrow lifts off and the solar panels open.               │
+│ fal         │ An impeller in the middle of the mark.                       │
+├─────────────┼──────────────────────────────────────────────────────────────┤
+│ Bulb        │ Turns the lights of the whole site on and off.               │
+│ Speaker     │ Turns sound on and off.                                      │
+│ Envelope    │ Opens, and takes you to the note.                            │
+│ Play button │ A tape deck. Runs the clips.                                 │
+│ Sneaker     │ Coils in the sole.                                           │
+│ Helmet      │ The visor is on a gear.                                      │
+│ Plane       │ A rubber-band propeller.                                     │
+│ Pad thai    │ The chopsticks pinch.                                        │
+├─────────────┼──────────────────────────────────────────────────────────────┤
+│ Arrow, hand, text caret, zoom lens, four-way move, hourglass               │
+│             │ The six original see-through cursors.                        │
+└─────────────┴──────────────────────────────────────────────────────────────┘
 ```
 
 Some of them do a job as well:

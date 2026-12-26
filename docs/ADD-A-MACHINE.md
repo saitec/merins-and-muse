@@ -40,7 +40,7 @@ def acme():
 A name like `'p:coil'` gives that part its own picture. `'fix'` bakes it into the shell.
 
 ```bash
-./t.sh acme
+bash t.sh acme
 ```
 
 > 🪤 Don't store your own values in `t.info` under `cx`, `cy` or `span`. Those move the camera.
@@ -50,7 +50,7 @@ A name like `'p:coil'` gives that part its own picture. `'fix'` bakes it into th
 A rough one first. It takes under a minute:
 
 ```bash
-CPU=1 ./r.sh out/acme 16 body,parts,shadow,mask
+CPU=1 bash r.sh out/acme 16 body,parts,shadow,mask
 ```
 
 Look at `out/acme/l_body.png`. When you like it, use 128 instead of 16. Leave out `CPU=1` to use the
@@ -59,7 +59,7 @@ graphics card, which is faster. If a mask comes out as a plain box, the card ran
 ## 4️⃣ Pack
 
 ```bash
-./p.sh acme
+bash p.sh acme
 ```
 
 This writes three pictures to `site/public/machines/` (full, small, still) and adds the part positions to `sheets.json`.
