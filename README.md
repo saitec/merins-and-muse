@@ -27,7 +27,6 @@ Press one and it runs.
 | 🎬 | [`docs/film/`](docs/film) | Screen recordings, light and dark |
 | 📸 | [`docs/screens/`](docs/screens) | Every section, light and dark, desktop and phone |
 | 🔧 | [`docs/ADD-A-MACHINE.md`](docs/ADD-A-MACHINE.md) | How to build your own |
-| 🙏 | [`CREDITS.md`](CREDITS.md) | Whose work is in here |
 
 ---
 
@@ -211,4 +210,4 @@ should say `failed: 0`. On an M3 Pro a long scroll ran at a typical 17 ms a fram
 - The note at the end sends nothing. It copies what you wrote and opens LinkedIn.
 - Clips play silently and link to where they came from.
 - The page stores two things in the visitor's own browser: lights on or off, and an unfinished note.
-- Company logos belong to those companies. See [CREDITS.md](CREDITS.md) before reusing anything.
+- Company logos belong to those companies.
