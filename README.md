@@ -3,7 +3,7 @@
 Merin Mandanna's portfolio, where every logo is a small see-through machine.
 Press one and it runs.
 
-**👉 See it live: https://saitec.github.io/merins-and-muse/**
+**Hosted version:** https://saitec.github.io/merins-and-muse/ · **Cloud artifact version:** https://claude.ai/artifact/LK5Yfc1NX2aFZ8x6ZpBoLA
 
 ![Going through the site](docs/film/tour.gif)
 
